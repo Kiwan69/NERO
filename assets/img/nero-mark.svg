@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 176" width="176" height="176" role="img" aria-label="NERO">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB02E"/>
+      <stop offset="0.5" stop-color="#FF7A00"/>
+      <stop offset="1" stop-color="#E8410A"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="176" height="176" rx="44" fill="url(#bg)"/>
+  <ellipse cx="60" cy="8" rx="140" ry="64" fill="url(#gloss)"/>
+
+  <!-- kubus -->
+  <g stroke="#FF9A1F" stroke-width="2.5" stroke-linejoin="round">
+    <polygon points="88,26 145.5,59 88,92 30.5,59" fill="#FFFFFF"/>
+    <polygon points="30.5,59 88,92 88,158 30.5,125" fill="#FFFFFF" fill-opacity="0.92"/>
+    <polygon points="88,92 145.5,59 145.5,125 88,158" fill="#FFFFFF" fill-opacity="0.82"/>
+  </g>
+  <!-- jaringan -->
+  <g stroke="#FF7A00" stroke-width="4" stroke-linecap="round">
+    <line x1="88" y1="92" x2="88" y2="59"/>
+    <line x1="88" y1="92" x2="59" y2="114"/>
+    <line x1="88" y1="92" x2="117" y2="114"/>
+  </g>
+  <g stroke="#E8410A" stroke-width="3.5">
+    <circle cx="88" cy="59" r="9" fill="#FFFFFF"/>
+    <circle cx="59" cy="114" r="9" fill="#FFFFFF"/>
+    <circle cx="117" cy="114" r="9" fill="#FFFFFF"/>
+    <circle cx="88" cy="92" r="11" fill="#E8410A"/>
+  </g>
+</svg>

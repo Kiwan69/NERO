@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 180" width="620" height="180" role="img" aria-label="Logo NERO">
+  <defs>
+    <linearGradient id="wtop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#FFA21F"/>
+    </linearGradient>
+    <linearGradient id="wleft" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#FF9A1F"/>
+      <stop offset="1" stop-color="#F26100"/>
+    </linearGradient>
+    <linearGradient id="wright" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#F9640A"/>
+      <stop offset="1" stop-color="#C92E08"/>
+    </linearGradient>
+    <radialGradient id="wnode" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFE2BF"/>
+    </radialGradient>
+  </defs>
+
+  <!-- tile putih + kubus berwarna -->
+  <rect x="6" y="10" width="150" height="150" rx="34" fill="#FFFFFF"/>
+  <g transform="translate(3.6,4) scale(0.88)">
+    <g stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">
+      <polygon points="88,26 145.5,59 88,92 30.5,59" fill="url(#wtop)"/>
+      <polygon points="30.5,59 88,92 88,158 30.5,125" fill="url(#wleft)"/>
+      <polygon points="88,92 145.5,59 145.5,125 88,158" fill="url(#wright)"/>
+    </g>
+    <g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+      <line x1="88" y1="92" x2="88" y2="59"/>
+      <line x1="88" y1="92" x2="59" y2="114"/>
+      <line x1="88" y1="92" x2="117" y2="114"/>
+    </g>
+    <g stroke="#D9400A" stroke-width="3">
+      <circle cx="88" cy="59" r="8" fill="url(#wnode)"/>
+      <circle cx="59" cy="114" r="8" fill="url(#wnode)"/>
+      <circle cx="117" cy="114" r="8" fill="url(#wnode)"/>
+      <circle cx="88" cy="92" r="10" fill="url(#wnode)"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="192" y="116" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="800" letter-spacing="8" fill="#FFFFFF">NERO</text>
+  <rect x="196" y="130" width="104" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.95"/>
+  <circle cx="316" cy="133" r="3.5" fill="#FFE2BF"/>
+  <circle cx="330" cy="133" r="3.5" fill="#FFD9A8" fill-opacity="0.85"/>
+</svg>

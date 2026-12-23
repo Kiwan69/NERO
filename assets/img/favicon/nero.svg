@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 176" width="176" height="176" role="img" aria-label="NERO">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB02E"/>
+      <stop offset="0.5" stop-color="#FF7A00"/>
+      <stop offset="1" stop-color="#E8410A"/>
+    </linearGradient>
+  </defs>
+  <rect width="176" height="176" rx="44" fill="url(#bg)"/>
+
+  <!-- kubus tebal untuk ukuran kecil -->
+  <g stroke="#FF9A1F" stroke-width="4.5" stroke-linejoin="round">
+    <polygon points="88,21 150,56 88,92 26,56" fill="#FFFFFF"/>
+    <polygon points="26,56 88,92 88,163 26,128" fill="#FFFFFF" fill-opacity="0.92"/>
+    <polygon points="88,92 150,56 150,128 88,163" fill="#FFFFFF" fill-opacity="0.82"/>
+  </g>
+  <g stroke="#E8410A" stroke-width="5">
+    <circle cx="88" cy="56" r="12" fill="#FFFFFF"/>
+    <circle cx="57" cy="116" r="12" fill="#FFFFFF"/>
+    <circle cx="119" cy="116" r="12" fill="#FFFFFF"/>
+    <circle cx="88" cy="92" r="14" fill="#E8410A"/>
+  </g>
+</svg>

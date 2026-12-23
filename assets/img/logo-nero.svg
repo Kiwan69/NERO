@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" role="img" aria-label="Logo NERO">
+  <title>NERO - Networked Entry &amp; Recording Organizer</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#FFA21F"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#FF9A1F"/>
+      <stop offset="1" stop-color="#F26100"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#F9640A"/>
+      <stop offset="1" stop-color="#C92E08"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8410A"/>
+      <stop offset="0.55" stop-color="#FF7A00"/>
+      <stop offset="1" stop-color="#FFB02E"/>
+    </linearGradient>
+    <radialGradient id="node" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFE2BF"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#7A1F00" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Icon: kotak 3D (inventory) dengan jaringan titik -->
+  <g transform="translate(38,36)">
+    <ellipse cx="88" cy="184" rx="66" ry="10" fill="#E8410A" fill-opacity="0.18"/>
+    <g stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">
+      <polygon points="88,8 156,47 88,86 20,47" fill="url(#top)"/>
+      <polygon points="20,47 88,86 88,164 20,125" fill="url(#left)"/>
+      <polygon points="88,86 156,47 156,125 88,164" fill="url(#right)"/>
+    </g>
+    <!-- jaringan -->
+    <g filter="url(#soft)" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+      <line x1="88" y1="86" x2="88" y2="47"/>
+      <line x1="88" y1="86" x2="54" y2="112"/>
+      <line x1="88" y1="86" x2="122" y2="112"/>
+    </g>
+    <g stroke="#D9400A" stroke-width="3.5">
+      <circle cx="88" cy="47" r="9" fill="url(#node)"/>
+      <circle cx="54" cy="112" r="9" fill="url(#node)"/>
+      <circle cx="122" cy="112" r="9" fill="url(#node)"/>
+      <circle cx="88" cy="86" r="11" fill="url(#node)"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="236" y="146" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" letter-spacing="8" fill="url(#txt)">NERO</text>
+  <rect x="240" y="164" width="120" height="7" rx="3.5" fill="url(#txt)"/>
+  <circle cx="376" cy="167.5" r="3.5" fill="#FFB02E"/>
+  <circle cx="390" cy="167.5" r="3.5" fill="#FFCB6B" fill-opacity="0.8"/>
+  <text x="240" y="204" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="1.6" fill="#8A4A22">Networked Entry &amp; Recording Organizer</text>
+</svg>

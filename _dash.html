@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="id" class="light-style layout-menu-fixed" dir="ltr" data-theme="theme-default"
+  data-assets-path="assets/" data-template="vertical-menu-template-free">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | NERO - Koperasi ULBI</title>
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('nero-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme-mode', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon/nero.svg?v=2" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/nero-16.png?v=6" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/nero-32.png?v=6" />
+  <link rel="icon" href="assets/img/favicon/favicon.ico?v=6" sizes="any" />
+  <link rel="apple-touch-icon" href="assets/img/favicon/nero-180.png?v=6" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/vendor/fonts/boxicons.css" />
+  <link rel="stylesheet" href="assets/vendor/css/core.css" />
+  <link rel="stylesheet" href="assets/vendor/css/theme-default.css" />
+  <link rel="stylesheet" href="assets/css/demo.css" />
+  <link rel="stylesheet" href="assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.css" />
+  <link rel="stylesheet" href="assets/css/nero.css?v=8" />
+  <script src="assets/vendor/js/helpers.js"></script>
+  <script src="assets/js/config.js"></script>
+</head>
+
+<body>
+  <div class="layout-wrapper layout-content-navbar">
+    <div class="layout-container">
+
+      <aside id="layout-menu" class="layout-menu menu-vertical menu bg-menu-theme">
+        <div class="app-brand demo">
+          <a href="index.php" class="app-brand-link">
+            <span class="app-brand-logo demo">
+              <img src="assets/img/nero-mark.svg?v=2" width="30" height="30"
+  alt="NERO" class="nero-logo" />
+            </span>
+            <span class="app-brand-text demo menu-text fw-bolder ms-2 nero-brand">NERO</span>
+          </a>
+          <a href="javascript:void(0);" class="layout-menu-toggle menu-link text-large ms-auto d-block d-xl-none">
+            <i class="bx bx-chevron-left bx-sm align-middle"></i>
+          </a>
+        </div>
+
+        <div class="menu-inner-shadow"></div>
+
+        <ul class="menu-inner py-1">
+          <li class="menu-item active">
+            <a href="index.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-home-circle"></i>
+              <div>Dashboard</div>
+            </a>
+          </li>
+
+                    <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">Inventory</span>
+          </li>
+          <li class="menu-item">
+            <a href="inventory.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-pie-chart-alt-2"></i>
+              <div>Analisis Inventory</div>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="stok-opname.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-check-shield"></i>
+              <div>Stok Opname</div>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="barang.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-package"></i>
+              <div>Barang</div>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="kategori.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-category"></i>
+              <div>Kategori</div>
+            </a>
+          </li>
+          <li class="menu-item">
+            <a href="supplier.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-store"></i>
+              <div>Supplier</div>
+            </a>
+          </li>
+
+          <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">Purchasing</span>
+          </li>
+          <li class="menu-item">
+            <a href="purchasing.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-cart"></i>
+              <div>Purchasing</div>
+            </a>
+          </li>
+          
+          <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">Penjualan</span>
+          </li>
+          <li class="menu-item">
+            <a href="penjualan.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-receipt"></i>
+              <div>Penjualan</div>
+            </a>
+          </li>
+
+          <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">Keuangan</span>
+          </li>
+          <li class="menu-item">
+            <a href="buku-keuangan.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-wallet"></i>
+              <div>Buku Keuangan</div>
+            </a>
+          </li>
+
+                    <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">Laporan</span>
+          </li>
+          <li
+            class="menu-item">
+            <a href="javascript:void(0);" class="menu-link menu-toggle">
+              <i class="menu-icon tf-icons bx bx-bar-chart-alt-2"></i>
+              <div>Laporan</div>
+            </a>
+            <ul class="menu-sub">
+              <li class="menu-item">
+                <a href="laporan.php" class="menu-link">
+                  <div>Ringkasan Laporan</div>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a href="laporan-inventory.php" class="menu-link">
+                  <div>Laporan Inventory</div>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a href="laporan-purchasing.php" class="menu-link">
+                  <div>Laporan Purchasing</div>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a href="laporan-penjualan.php" class="menu-link">
+                  <div>Laporan Penjualan</div>
+                </a>
+              </li>
+              <li class="menu-item">
+                <a href="laporan-keuangan.php" class="menu-link">
+                  <div>Laporan Keuangan</div>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="menu-header small text-uppercase">
+            <span class="menu-header-text">Sistem</span>
+          </li>
+          <li class="menu-item">
+            <a href="pengguna.php" class="menu-link">
+              <i class="menu-icon tf-icons bx bx-user-circle"></i>
+              <div>Pengguna</div>
+            </a>
+          </li>
+                  </ul>
+
+        <div class="nero-sidebar-foot px-4 py-3">
+          <small class="text-muted d-block">Koperasi ULBI</small>
+        </div>
+      </aside>
+
+      <div class="layout-page">
+        <nav class="layout-navbar container-xxl navbar navbar-expand-xl navbar-detached align-items-center bg-navbar-theme"
+          id="layout-navbar">
+          <div class="layout-menu-toggle navbar-nav align-items-xl-center me-3 me-xl-0 d-xl-none">
+            <a class="nav-item nav-link px-0 me-xl-4" href="javascript:void(0)">
+              <i class="bx bx-menu bx-sm"></i>
+            </a>
+          </div>
+
+          <div class="navbar-nav-right d-flex align-items-center" id="navbar-collapse">
+            <div class="navbar-nav align-items-center">
+              <span class="navbar-text small text-muted d-none d-md-block">
+                <i class="bx bx-buildings me-1"></i>NERO &middot; Koperasi ULBI
+              </span>
+            </div>
+
+            <ul class="navbar-nav flex-row align-items-center ms-auto">
+              <li class="nav-item d-flex align-items-center me-2">
+                <button type="button" class="theme-toggle" data-theme-toggle title="Mode gelap"
+                  aria-label="Aktifkan mode gelap">
+                  <i class="bx bx-moon bx-sm"></i>
+                </button>
+              </li>
+              <li class="nav-item navbar-dropdown dropdown-user dropdown">
+                <a class="nav-link dropdown-toggle hide-arrow" href="javascript:void(0);" data-bs-toggle="dropdown">
+                  <div class="avatar avatar-online">
+                    <span class="avatar-initial rounded-circle bg-label-primary fw-bold">
+                      O                    </span>
+                  </div>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li>
+                    <a class="dropdown-item" href="javascript:void(0);">
+                      <div class="d-flex">
+                        <div class="flex-shrink-0 me-3">
+                          <div class="avatar avatar-online">
+                            <span class="avatar-initial rounded-circle bg-label-primary fw-bold">
+                              O                            </span>
+                          </div>
+                        </div>
+                        <div class="flex-grow-1">
+                          <span class="fw-semibold d-block">Owner Koperasi</span>
+                          <small class="text-muted text-capitalize">owner</small>
+                        </div>
+                      </div>
+                    </a>
+                  </li>
+                  <li><div class="dropdown-divider"></div></li>
+                  <li>
+                    <a class="dropdown-item" href="logout.php">
+                      <i class="bx bx-power-off me-2"></i>
+                      <span class="align-middle">Keluar</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="content-wrapper">
+          <div class="container-xxl flex-grow-1 container-p-y">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4 no-print">
+              <h4 class="fw-bold mb-0"><i class="bx bx-home-circle me-1 text-primary"></i>Dashboard</h4>
+              <div></div>
+            </div>
+
+            
+<div class="row g-4 mb-4">
+  <div class="col-lg-8">
+    <div class="card hero-card h-100">
+      <div class="card-body p-4 p-md-5 d-flex flex-column justify-content-center">
+        <span class="badge bg-accent mb-3">Koperasi ULBI &middot; 29 November 2026</span>
+        <h3 class="hero-title fw-bold mb-2"><span id="salamWaktu">Selamat Pagi</span>,
+          Owner Koperasi</h3>
+                  <p class="mb-4">Pantau persediaan dan keuangan koperasi hari ini. Ada <strong>1</strong>
+            barang yang stoknya sudah mencapai batas minimum.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="purchasing.php?aksi=tambah" class="btn btn-accent">
+              <i class="bx bx-cart me-1"></i>Catat Purchasing
+            </a>
+            <a href="penjualan.php?aksi=tambah" class="btn btn-outline-light">
+              <i class="bx bx-receipt me-1"></i>Catat Penjualan
+            </a>
+          </div>
+              </div>
+    </div>
+  </div>
+  <div class="col-lg-4">
+    <div class="row g-4">
+              <div class="col-6">
+          <div class="card kpi-card h-100">
+            <div class="card-body">
+              <div class="kpi-icon kpi-amber mb-3"><i class="bx bx-package"></i></div>
+              <div class="kpi-value">12</div>
+              <div class="kpi-label">Jenis barang</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="card kpi-card h-100">
+            <div class="card-body">
+              <div class="kpi-icon kpi-orange mb-3"><i class="bx bx-error-circle"></i></div>
+              <div class="kpi-value">1</div>
+              <div class="kpi-label">Stok menipis</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="card kpi-card h-100">
+            <div class="card-body">
+              <div class="kpi-icon kpi-green mb-3"><i class="bx bx-cart"></i></div>
+              <div class="kpi-value">3</div>
+              <div class="kpi-label">Purchasing bulan ini</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="card kpi-card h-100">
+            <div class="card-body">
+              <div class="kpi-icon kpi-red mb-3"><i class="bx bx-receipt"></i></div>
+              <div class="kpi-value">3</div>
+              <div class="kpi-label">Penjualan bulan ini</div>
+            </div>
+          </div>
+        </div>
+          </div>
+  </div>
+</div>
+
+  <div class="row g-3 mb-4">
+    <div class="col-sm-6 col-xl-3">
+      <a href="purchasing.php?aksi=tambah" class="quick-tile h-100">
+        <span class="quick-icon"><i class="bx bx-cart"></i></span>
+        <span>
+          <span class="quick-title d-block">Purchasing</span>
+          <span class="quick-sub">Catat pembelian stok</span>
+        </span>
+      </a>
+    </div>
+    <div class="col-sm-6 col-xl-3">
+      <a href="penjualan.php?aksi=tambah" class="quick-tile quick-red h-100">
+        <span class="quick-icon"><i class="bx bx-receipt"></i></span>
+        <span>
+          <span class="quick-title d-block">Penjualan</span>
+          <span class="quick-sub">Catat penjualan barang</span>
+        </span>
+      </a>
+    </div>
+    <div class="col-sm-6 col-xl-3">
+      <a href="buku-keuangan.php" class="quick-tile quick-green h-100">
+        <span class="quick-icon"><i class="bx bx-wallet"></i></span>
+        <span>
+          <span class="quick-title d-block">Buku Keuangan</span>
+          <span class="quick-sub">Mutasi kas koperasi</span>
+        </span>
+      </a>
+    </div>
+    <div class="col-sm-6 col-xl-3">
+      <a href="laporan.php" class="quick-tile quick-amber h-100">
+        <span class="quick-icon"><i class="bx bx-file"></i></span>
+        <span>
+          <span class="quick-title d-block">Laporan</span>
+          <span class="quick-sub">Laporan per modul</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <div class="row g-4 mb-4">
+    <div class="col-xl-8">
+      <div class="card h-100">
+        <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+          <div>
+            <h5 class="mb-0">Arus Barang</h5>
+            <small class="text-muted">6 bulan terakhir &middot; jumlah unit</small>
+          </div>
+          <div class="chart-legend">
+            <span class="chart-legend-item"><span class="chart-dot grad-masuk"></span>Purchasing</span>
+            <span class="chart-legend-item"><span class="chart-dot grad-keluar"></span>Penjualan</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div id="chartMasukKeluar"></div>
+
+          <div class="chart-summary">
+            <div class="chart-summary-item">
+              <span class="chart-summary-icon grad-masuk"><i class="bx bx-cart"></i></span>
+              <span>
+                <span class="chart-summary-label d-block">Total purchasing</span>
+                <span class="chart-summary-value">957 <small>unit</small></span>
+              </span>
+            </div>
+            <div class="chart-summary-item">
+              <span class="chart-summary-icon grad-keluar"><i class="bx bx-receipt"></i></span>
+              <span>
+                <span class="chart-summary-label d-block">Total penjualan</span>
+                <span class="chart-summary-value">184 <small>unit</small></span>
+              </span>
+            </div>
+            <a href="purchasing.php" class="chart-summary-link ms-auto">
+              Lihat purchasing <i class="bx bx-right-arrow-alt"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-xl-4">
+      <div class="card h-100">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <h5 class="mb-0">Komposisi Stok</h5>
+          <small class="text-muted">per kategori</small>
+        </div>
+        <div class="card-body">
+          <div class="chart-donut-wrap">
+            <div id="chartKategori"></div>
+            <div class="donut-center">
+              <span class="donut-total">957</span>
+              <span class="donut-label">unit tersimpan</span>
+            </div>
+          </div>
+          <div class="legend-list mt-3">
+                                        <div class="legend-item">
+                <span class="legend-dot" style="background: #f97316"></span>
+                <span class="text-truncate">Alat Tulis Kantor</span>
+                <span class="legend-value ms-auto">470                  <small class="text-muted fw-normal">(49%)</small>
+                </span>
+              </div>
+                                        <div class="legend-item">
+                <span class="legend-dot" style="background: #fb923c"></span>
+                <span class="text-truncate">Sembako</span>
+                <span class="legend-value ms-auto">283                  <small class="text-muted fw-normal">(30%)</small>
+                </span>
+              </div>
+                                        <div class="legend-item">
+                <span class="legend-dot" style="background: #fbbf24"></span>
+                <span class="text-truncate">Makanan Ringan &amp; Minuman</span>
+                <span class="legend-value ms-auto">91                  <small class="text-muted fw-normal">(10%)</small>
+                </span>
+              </div>
+                                        <div class="legend-item">
+                <span class="legend-dot" style="background: #fdba74"></span>
+                <span class="text-truncate">Peralatan Kebersihan</span>
+                <span class="legend-value ms-auto">67                  <small class="text-muted fw-normal">(7%)</small>
+                </span>
+              </div>
+                                        <div class="legend-item">
+                <span class="legend-dot" style="background: #c2410c"></span>
+                <span class="text-truncate">Perangkat Elektronik</span>
+                <span class="legend-value ms-auto">46                  <small class="text-muted fw-normal">(5%)</small>
+                </span>
+              </div>
+                      </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="row g-4 mb-4">
+    <div class="col-lg-4">
+      <div class="card value-card h-100">
+        <div class="card-body d-flex flex-column">
+          <i class="bx bx-wallet-alt value-icon"></i>
+          <span class="value-label mb-2">Nilai Persediaan</span>
+          <span class="value-num">Rp 15.107.500</span>
+          <span class="value-sub mt-2">Total 957 unit dari
+            12 jenis barang</span>
+          <div class="mt-auto pt-3 d-flex flex-wrap gap-2">
+            <span class="value-chip"><i class="bx bx-purchase-tag-alt"></i>Harga beli</span>
+            <span class="value-chip"><i class="bx bx-buildings"></i>3 supplier</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card h-100">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <h5 class="mb-0">Perlu Restock</h5>
+          <a href="barang.php" class="small text-decoration-none">Lihat semua</a>
+        </div>
+        <div class="card-body">
+                                                  <div class="mb-3">
+                <div class="stok-meta">
+                  <span class="fw-semibold text-truncate me-2">Air Mineral 600 ml</span>
+                  <span class="text-nowrap">16 / min 20</span>
+                </div>
+                <div class="stok-bar is-danger"><span style="width: 40%"></span></div>
+                <div class="small text-muted mt-1">Makanan Ringan &amp; Minuman &middot; dus</div>
+              </div>
+                              </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card h-100">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <h5 class="mb-0">Paling Laris</h5>
+          <small class="text-muted">semua periode</small>
+        </div>
+        <div class="card-body">
+                                                  <div class="mb-3">
+                <div class="rank-row top-1 mb-1">
+                  <span class="rank-no">1</span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="rank-name text-truncate">Pulpen Standard AE7</div>
+                    <div class="rank-sub">40 pcs terjual</div>
+                  </div>
+                </div>
+                <div class="stok-bar is-ok"><span style="width: 100%"></span></div>
+              </div>
+                                        <div class="mb-3">
+                <div class="rank-row  mb-1">
+                  <span class="rank-no">2</span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="rank-name text-truncate">Map Plastik Bening</div>
+                    <div class="rank-sub">30 pcs terjual</div>
+                  </div>
+                </div>
+                <div class="stok-bar is-ok"><span style="width: 75%"></span></div>
+              </div>
+                                        <div class="mb-3">
+                <div class="rank-row  mb-1">
+                  <span class="rank-no">3</span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="rank-name text-truncate">Buku Tulis Sidu 38 Lembar</div>
+                    <div class="rank-sub">25 pcs terjual</div>
+                  </div>
+                </div>
+                <div class="stok-bar is-ok"><span style="width: 63%"></span></div>
+              </div>
+                                        <div class="mb-3">
+                <div class="rank-row  mb-1">
+                  <span class="rank-no">4</span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="rank-name text-truncate">Sabun Cuci Piring 800 ml</div>
+                    <div class="rank-sub">25 botol terjual</div>
+                  </div>
+                </div>
+                <div class="stok-bar is-ok"><span style="width: 63%"></span></div>
+              </div>
+                                        <div class="">
+                <div class="rank-row  mb-1">
+                  <span class="rank-no">5</span>
+                  <div class="flex-grow-1 min-w-0">
+                    <div class="rank-name text-truncate">Gula Pasir 1 kg</div>
+                    <div class="rank-sub">20 pack terjual</div>
+                  </div>
+                </div>
+                <div class="stok-bar is-ok"><span style="width: 50%"></span></div>
+              </div>
+                              </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-12">
+      <div class="card">
+        <div class="card-header d-flex justify-content-between align-items-center">
+          <h5 class="mb-0">Aktivitas Terbaru</h5>
+          <div class="d-flex gap-2 small">
+            <a href="purchasing.php" class="text-decoration-none">Purchasing</a>
+            <span class="text-muted">&middot;</span>
+            <a href="penjualan.php" class="text-decoration-none">Penjualan</a>
+          </div>
+        </div>
+        <div class="card-body">
+                      <div class="nero-timeline">
+                              <div class="timeline-item is-out">
+                  <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                    <div>
+                      <div class="timeline-title">
+                        <a href="penjualan.php?detail=9"
+                          class="text-decoration-none">PJ-261124-009</a>
+                        <span class="badge bg-label-primary ms-1">
+                          Penjualan                        </span>
+                      </div>
+                      <div class="timeline-meta">Penjualan ke Unit Koperasi Mahasiswa &middot; 14 unit</div>
+                    </div>
+                    <div class="timeline-time text-nowrap">24 November 2026</div>
+                  </div>
+                </div>
+                              <div class="timeline-item is-in">
+                  <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                    <div>
+                      <div class="timeline-title">
+                        <a href="purchasing.php?detail=7"
+                          class="text-decoration-none">PO-261124-007</a>
+                        <span class="badge bg-label-warning ms-1">
+                          Purchasing                        </span>
+                      </div>
+                      <div class="timeline-meta">Pembelian dari PT Sinar Jaya Abadi &middot; 72 unit</div>
+                    </div>
+                    <div class="timeline-time text-nowrap">24 November 2026</div>
+                  </div>
+                </div>
+                              <div class="timeline-item is-out">
+                  <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                    <div>
+                      <div class="timeline-title">
+                        <a href="penjualan.php?detail=5"
+                          class="text-decoration-none">PJ-0005</a>
+                        <span class="badge bg-label-primary ms-1">
+                          Penjualan                        </span>
+                      </div>
+                      <div class="timeline-meta">Penjualan ke Unit Koperasi Mahasiswa &middot; 22 unit</div>
+                    </div>
+                    <div class="timeline-time text-nowrap">22 November 2026</div>
+                  </div>
+                </div>
+                              <div class="timeline-item is-in">
+                  <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                    <div>
+                      <div class="timeline-title">
+                        <a href="purchasing.php?detail=5"
+                          class="text-decoration-none">PO-0005</a>
+                        <span class="badge bg-label-warning ms-1">
+                          Purchasing                        </span>
+                      </div>
+                      <div class="timeline-meta">Pembelian dari CV Sumber Makmur &middot; 80 unit</div>
+                    </div>
+                    <div class="timeline-time text-nowrap">20 November 2026</div>
+                  </div>
+                </div>
+                              <div class="timeline-item is-out">
+                  <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                    <div>
+                      <div class="timeline-title">
+                        <a href="penjualan.php?detail=4"
+                          class="text-decoration-none">PJ-0004</a>
+                        <span class="badge bg-label-primary ms-1">
+                          Penjualan                        </span>
+                      </div>
+                      <div class="timeline-meta">Penjualan ke Bagian Kebersihan &middot; 18 unit</div>
+                    </div>
+                    <div class="timeline-time text-nowrap">16 November 2026</div>
+                  </div>
+                </div>
+                              <div class="timeline-item is-in">
+                  <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                    <div>
+                      <div class="timeline-title">
+                        <a href="purchasing.php?detail=4"
+                          class="text-decoration-none">PO-0004</a>
+                        <span class="badge bg-label-warning ms-1">
+                          Purchasing                        </span>
+                      </div>
+                      <div class="timeline-meta">Pembelian dari PT Sinar Jaya Abadi &middot; 100 unit</div>
+                    </div>
+                    <div class="timeline-time text-nowrap">11 November 2026</div>
+                  </div>
+                </div>
+                          </div>
+                  </div>
+      </div>
+    </div>
+  </div>
+
+          </div>
+
+          <footer class="content-footer footer bg-footer-theme">
+            <div class="container-xxl d-flex flex-wrap justify-content-between py-2 flex-md-row flex-column">
+              <div class="mb-2 mb-md-0 small">
+                &copy; 2026 <span class="fw-semibold">NERO</span> &middot; Koperasi ULBI
+              </div>
+              <div class="small text-muted">
+                Sistem Informasi Koperasi
+              </div>
+            </div>
+          </footer>
+
+          <div class="content-backdrop fade"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="layout-overlay layout-menu-toggle"></div>
+  </div>
+
+  <script src="assets/vendor/libs/jquery/jquery.js"></script>
+  <script src="assets/vendor/libs/popper/popper.js"></script>
+  <script src="assets/vendor/js/bootstrap.js"></script>
+  <script src="assets/vendor/libs/perfect-scrollbar/perfect-scrollbar.js"></script>
+  <script src="assets/vendor/js/menu.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/vendor/libs/apex-charts/apexcharts.js"></script>
+<script>
+  var labelBulan = ["Jun 26","Jul 26","Agu 26","Sep 26","Okt 26","Nov 26"];
+  var dataMasuk = [430,0,210,0,65,252];
+  var dataKeluar = [0,65,0,30,35,54];
+  var labelKategori = ["Alat Tulis Kantor","Sembako","Makanan Ringan & Minuman","Peralatan Kebersihan","Perangkat Elektronik"];
+  var dataKategori = [470,283,91,67,46];
+  var warnaKategori = ["#f97316","#fb923c","#fbbf24","#fdba74","#c2410c","#f59e0b","#ffedd5"];
+
+  function temaSekarang() {
+    return document.documentElement.getAttribute("data-theme-mode") === "dark";
+  }
+  var dark = temaSekarang();
+  var warnaSumbu = dark ? "#c9ab98" : "#9a6b4f";
+  var warnaGrid = dark ? "#3a2a22" : "#f6e3d5";
+  var warnaKartu = dark ? "#211812" : "#fff";
+
+  var chart = new ApexCharts(document.querySelector("#chartMasukKeluar"), {
+    chart: {
+      type: "bar", height: 300, toolbar: { show: false }, fontFamily: "Public Sans, sans-serif",
+      dropShadow: { enabled: true, top: 4, left: 0, blur: 6, opacity: 0.14 }
+    },
+    series: [
+      { name: "Purchasing", data: dataMasuk },
+      { name: "Penjualan", data: dataKeluar }
+    ],
+    colors: ["#fbbf24", "#ea580c"],
+    fill: {
+      type: "gradient",
+      gradient: { shade: "light", type: "vertical", shadeIntensity: 0.45, opacityFrom: 1, opacityTo: 1, stops: [0, 100] }
+    },
+    plotOptions: { bar: { columnWidth: "48%", borderRadius: 10, borderRadiusApplication: "end" } },
+    dataLabels: { enabled: false },
+    stroke: { show: false },
+    xaxis: { categories: labelBulan, axisBorder: { show: false }, axisTicks: { show: false },
+      labels: { style: { colors: warnaSumbu, fontSize: "11px", fontWeight: 500 } } },
+    yaxis: { tickAmount: 4, labels: { style: { colors: warnaSumbu, fontSize: "11px" } } },
+    grid: { borderColor: warnaGrid, strokeDashArray: 4, padding: { left: 4, right: 4 } },
+    legend: { show: false },
+    tooltip: { theme: dark ? "dark" : "light", shared: true, intersect: false,
+      y: { formatter: function (v) { return v + " unit"; } } }
+  });
+  chart.render();
+
+  var chartKategori = new ApexCharts(document.querySelector("#chartKategori"), {
+    chart: { type: "donut", height: 240, fontFamily: "Public Sans, sans-serif" },
+    series: dataKategori,
+    labels: labelKategori,
+    colors: warnaKategori,
+    stroke: { width: 3, colors: [warnaKartu] },
+    dataLabels: { enabled: false },
+    legend: { show: false },
+    plotOptions: { pie: { expandOnClick: false, donut: { size: "72%" } } },
+    tooltip: { theme: dark ? "dark" : "light", y: { formatter: function (v) { return v + " unit"; } } }
+  });
+  chartKategori.render();
+
+  document.addEventListener("nero-theme-change", function (e) {
+    var gelap = e.detail === "dark";
+    var sumbu = gelap ? "#c9ab98" : "#9a6b4f";
+    var grid = gelap ? "#3a2a22" : "#f6e3d5";
+    var kartu = gelap ? "#211812" : "#fff";
+    chart.updateOptions({
+      xaxis: { labels: { style: { colors: sumbu } } },
+      yaxis: { labels: { style: { colors: sumbu } } },
+      grid: { borderColor: grid },
+      tooltip: { theme: gelap ? "dark" : "light" }
+    });
+    chartKategori.updateOptions({
+      stroke: { colors: [kartu] },
+      tooltip: { theme: gelap ? "dark" : "light" }
+    });
+  });
+
+  function salamDariJam(jam) {
+    if (jam < 11) return "Selamat Pagi";
+    if (jam < 15) return "Selamat Siang";
+    if (jam < 19) return "Selamat Sore";
+    return "Selamat Malam";
+  }
+
+  function perbaruiSalam() {
+    var el = document.getElementById("salamWaktu");
+    if (el) {
+      el.textContent = salamDariJam(new Date().getHours());
+    }
+  }
+
+  perbaruiSalam();
+  setInterval(perbaruiSalam, 60000);
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) {
+      perbaruiSalam();
+    }
+  });
+</script></body>
+
+</html>
